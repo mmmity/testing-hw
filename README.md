@@ -7,4 +7,6 @@ HW for testing course in MIPT
 
 Домашка на 10/13: [hw-10-13.md](hw-10-13.md)
 
-Домашка на 01/12 по автотестам: [hw-12-01-autotests](hw-12-01-autotests/)
+Домашка на 12/01 по автотестам: [hw-12-01-autotests](hw-12-01-autotests/)
+
+Домашка (вероятно) на 12/01 по веб-автотестам: [hw-12-01-web-autotests](hw-12-01-web-autotests/)
