@@ -10,3 +10,5 @@ HW for testing course in MIPT
 Домашка на 12/01 по автотестам: [hw-12-01-autotests](hw-12-01-autotests/)
 
 Домашка (вероятно) на 12/01 по веб-автотестам: [hw-12-01-web-autotests](hw-12-01-web-autotests/)
+
+Домашка на 12/13 по нагрузочному тестированию: [hw-12-13-highload](hw-12-13-highload/)
